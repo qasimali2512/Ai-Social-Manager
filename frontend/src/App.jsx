@@ -8,6 +8,7 @@ import {
 import { AuthProvider } from "./context/AuthContext";
 import ProtectedRoute from "./components/ProtectedRoute";
 import AppLayout from "./components/AppLayout/AppLayout";
+import ServerWarmupBanner from "./components/ServerWarmupBanner";
 
 // Public Pages
 import Landing from "./pages/Landing/Landing";
@@ -114,6 +115,7 @@ function App() {
     <BrowserRouter>
 
       <AuthProvider>
+        <ServerWarmupBanner />
 
         <Routes>
 
